@@ -28,9 +28,9 @@ returns the raw TIMG character codes from the specified TIMG image.
        
  - TIMGprep:    
 returns a properly formatted TIMG image file structure. ready to be saved into a .TIMG file.       
-`TIMGprep(charcodedata, charmode, pictitle)`      
+`LIBTIMG.TIMGprep(charcodedata, charmode, pictitle)`      
 
  - TIMGmode2expand:       
 returns mode 1 equivalents of directly provided mode 2 TIMG data, (needed to avoid squash distortion for displaying mode 2 data with inline function)       
-`TIMGmode2expand(charcodedata)`
+`LIBTIMG.TIMGmode2expand(charcodedata)`
        
