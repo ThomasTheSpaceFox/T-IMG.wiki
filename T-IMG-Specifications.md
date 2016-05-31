@@ -61,16 +61,8 @@ T=T-black
 D=T-Cyan       
 J=T-Purple       
 N=T-Yellow       
-L=Light Black 
-### T-COL
-piping Codes to T-COL.sh     
-where `$TCOL` points to the path of T-COL.sh     
-`echo "RRRR>^BBBB>^GGGG>^!" | $TCOL `   
-similarly to a T-IMG image, the sequence ends with `!`      
-      
-T-COL special escape codes      
-`>`  =escape character       
-`>^` =escape sequence for an new line.    
+L=Light Black
+"-"=special newline character code for inline function in LIBTIMG.py
 ### .TIMG files
 `sample T-IMG terminal image.`     
 `1`     
