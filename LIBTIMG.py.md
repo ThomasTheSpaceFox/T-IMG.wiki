@@ -41,7 +41,7 @@ returns mode 1 equivalents of directly provided mode 2 TIMG data, (needed to avo
 Replace a specified character code with another.         
 `LIBTIMG.coderep(<timg charcacter code data>, <code to replace>, <code to replace other code with>)`
 
-note: that in coordinate based functions Y always refers to lines and X always refers to columns, also note that teh "grid" starts as X:1,Y:1 in the upper left corner for example:     
+note: that in coordinate based functions Y always refers to lines and X always refers to columns, also note that the "grid" starts as X:1,Y:1 in the upper left corner for example:     
         
 `ABC`       
 `XYZ`     
