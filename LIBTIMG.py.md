@@ -66,5 +66,14 @@ draw a line between two specified points, will call hlinedraw or vlinedraw if ap
        
  - reppoint        
 Replace a specified point in a set of timg data        
-`LIBTIMG.reppoint(<timg charcacter code data>, <timg character code to use>, liney, colx)`         
+`LIBTIMG.reppoint(<timg charcacter code data>, <timg character code to use>, liney, colx)`      
+          
+ - overlay         
+overlay one set of timg data over  another with the local coordinate 1,1 of the data being overlaid, matching up with the specified coordinate of the base timg data. this specified coordinate can be below "1,1" to have the image cut off at the left or top of the base image,  you can also specify a coordinate close to the bottom of the right of the base image. overlay will not place a point that is not in  the base image, (much like reppoint).    
+`LIBTIMG.overlay(<base-timg-data>, <data-to-overlay>, <line-Y>, <col-X>)`         
+       
+ - imggen        
+generate a plain timg image data set at the specified size, line(Y) and columns (X), using the specified timg color code.       
+`LIBTIMG.imggen(<col-code>, <size-Y>, <size-X>)`     
+   
          
